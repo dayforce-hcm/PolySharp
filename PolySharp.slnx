@@ -6,8 +6,11 @@
   </Folder>
   <Folder Name="/Tests/">
     <File Path="tests/PolySharp.NuGet/PolySharp.NuGet.csproj" />
+    <Project Path="tests/PolySharp.InternalsVisibleTo.Tests/PolySharp.InternalsVisibleTo.Tests.csproj" />
     <Project Path="tests/PolySharp.MinimumCSharpVersion.Tests/PolySharp.MinimumCSharpVersion.Tests.csproj" />
     <Project Path="tests/PolySharp.PolySharpUseTypeAliasForUnmanagedCallersOnlyAttribute.Tests/PolySharp.PolySharpUseTypeAliasForUnmanagedCallersOnlyAttribute.Tests.csproj" />
+    <Project Path="tests/PolySharp.TestLibraryA/PolySharp.TestLibraryA.csproj" />
+    <Project Path="tests/PolySharp.TestLibraryB/PolySharp.TestLibraryB.csproj" />
     <Project Path="tests/PolySharp.Tests.UsePublicAccessibility/PolySharp.Tests.UsePublicAccessibility.csproj" />
     <Project Path="tests/PolySharp.Tests/PolySharp.Tests.csproj" />
     <Project Path="tests/PolySharp.TypeForwards.Tests/PolySharp.TypeForwards.Tests.csproj" />
