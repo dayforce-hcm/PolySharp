@@ -12,6 +12,6 @@
   </ItemGroup>
 
   <!-- Import the PolySharp targets manually since we're using ProjectReference instead of PackageReference -->
-  <Import Project="..\..\src\PolySharp.SourceGenerators\PolySharp.targets" />
+  <Import Project="..\..\src\PolySharp.SourceGenerators\PolySharp.TemporaryIssue50Workaround.targets" />
 
 </Project>

@@ -3,7 +3,7 @@
   <!-- Get the analyzer from the PolySharp NuGet package -->
   <Target Name="_PolySharpGatherAnalyzers">
     <ItemGroup>
-      <_PolySharpAnalyzer Include="@(Analyzer)" Condition="'%(Analyzer.NuGetPackageId)' == 'PolySharp'" />
+      <_PolySharpAnalyzer Include="@(Analyzer)" Condition="'%(Analyzer.NuGetPackageId)' == 'PolySharp.TemporaryIssue50Workaround'" />
     </ItemGroup>
   </Target>
 
