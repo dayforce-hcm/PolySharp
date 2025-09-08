@@ -4,6 +4,8 @@
 
 **PolySharp** provides generated, source-only polyfills for C# language features, to easily use all runtime-agnostic features downlevel. The package is distributed as a source generator, so that it will automatically detect which polyfills are needed depending on the target framework and project in use: just add a reference to **PolySharp**, set your C# language version to latest, and have fun!
 
+This particular version is a temporary spinoff of the main **PolySharp** package, which is intended to be used until the issue https://github.com/Sergio0694/PolySharp/issues/50 is fixed.
+
 # TLDR? What is this for? ✨
 
 Put simply: are you working on .NET Framework, or UWP, or some other older .NET runtime and still would like to use all the cool new features that C# 13 has? Well this library lets you do just that! It will generate for you all the "magic types" that the C# compiler needs to "see" in order for it to allow using new language features even if you're not using the latest framework out there.
